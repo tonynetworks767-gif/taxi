@@ -1,0 +1,1107 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    scroll-behavior:smooth;
+}
+/* header */
+header{
+    height: 83vh;
+    background: url(../images/Layer-3.png);
+    background-position: center;
+    background-size: cover;
+    overflow-x: hidden;
+}
+header nav{
+    padding: 2vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header nav .logo{
+    width: 15vw;
+    text-align: center;
+}
+header nav .logo h1{
+    color: white;
+    text-transform: capitalize;
+    font-family: "poppins",sans-serif;
+}
+header nav .logo h1 span{
+    color: gold;
+    text-transform: uppercase;
+    font-family: 'poppins',sans-serif;
+}
+header nav .logo h2{
+    color: white;
+    font-size: 1rem;
+}
+header nav .nav-links{
+    width: 50vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+header nav .nav-links li a{
+  color: white;
+  font-family: "poppins",sans-serif;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 1s linear;
+  border-radius: 1.5vw;
+  padding: 1.2vw ;
+}
+header nav .nav-links li a:hover{
+    background: gold;
+    color: black;
+}
+header nav .nav-links button{
+    color: white;
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: none;
+    padding-right: 1vw;
+}
+header .lettre{
+    text-align: center;
+    width: 30vw;
+    margin: 1.5vw 35vw;
+}
+header .lettre h3{
+    color: gold;
+    font-family: 'poppins',sans-serif;
+    font-size: 2vw;
+    text-transform: uppercase;
+}
+header .lettre h4{
+    font-size: 3.5vw;
+    color: white;
+    font-family: 'poppins',sans-serif;
+}
+header .lettre p{
+    color: white;
+    font-size: 2.1vw;
+    letter-spacing: .2vw;
+}
+header .pic{
+    width: 45vw;
+    position: absolute;
+    margin: 1vw 27.5vw;
+}
+header .pic img{
+    width: 90%;
+    object-fit: cover;
+}
+/* section */
+
+.section{
+    height: 40vw;
+    background: gold;
+    align-items: center;
+    justify-content: space-evenly;
+    display: flex;
+}
+.section .propos{
+    width: 30vw;
+    height: 25vw;
+    /* border: 2px solid; */
+}
+.section .propos h4{
+    font-size: 2vw;
+    text-transform: uppercase;
+    text-align: justify;
+    font-family: 'poppins',sans-serif;
+}
+.section .propos h5{
+    font-size: 2.5vw;
+    text-transform: uppercase;
+    font-family: "poppins",sans-serif;
+    text-align: justify;
+}
+section .propos p{
+    font-size: 1.2vw;
+    text-align: justify;
+    margin-top: 1.5vw;
+    color: black;
+}
+.section .propos a{
+    background: black;
+    display: inline-block;
+    padding: .7vw;
+    margin-top: 3vw;
+    transition: 2s;
+    color: white;
+    border-radius: .7vw;
+    text-transform: uppercase;
+    font-family: "poppins",sans-serif;
+}
+.section .propos a:hover{
+    background:orangered;
+}
+.section .my-form {
+    width: 22vw;
+    height: 25vw;
+    background: white;
+}
+.section .my-form h2{
+    background-color: black;
+    padding: 1vw 0 1vw 1.5vw ;
+    font-family: 'poppins',sans-serif;
+    text-transform: uppercase;
+    font-size:1.3vw;
+    color: white;
+}
+.section .my-form h2 span{
+    color: gold;
+}
+.section .my-form form input{
+    background: white;
+    border: none;
+    outline: none;
+    border-bottom: 1.8px solid rgb(202, 200, 200);
+    width: 10vw;
+    margin-bottom: .8vw;
+    padding: .8vw;
+    text-align: justify;
+    font-family: 'poppins',sans-serif;
+}
+.section .my-form form input:focus{
+    color: rgb(10, 10, 10);
+}
+.section .my-form form .place{
+    width: 80%;
+}
+.section .my-form form button{
+    background: black;
+    border: none;
+    outline: none;
+    padding: .3vw;
+    display: inline-block;
+    cursor: pointer;
+    transition: 2s;
+    margin: 2vw 10%;
+    border-radius: .3vw;
+    text-transform: uppercase;
+    width: 80%;
+    color: white;
+}
+.section .my-form form button:hover{
+    background: orangered;
+}
+
+/* main */
+main{
+    height: 42vw;
+    background-color: white;
+}
+main h5{
+    margin-top: 3vw;
+    color: orangered;
+    text-align: center;
+    font-family: 'poppins',sans-serif;
+    text-transform: uppercase;
+    font-size:2.5vw;
+}
+main h6{
+    text-align: center;
+    font-family: 'poppins',sans-serif;
+    text-transform: uppercase;
+    font-size: 3vw;
+
+}
+main .container{
+    width: 80vw;
+    margin: 3.5vw 10vw 0 10vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 2vw;
+}
+main .container .taxi{
+    width: 20vw;
+    background: rgba(201, 197, 197, 0.267);
+    text-align: center;
+    position: relative;
+    transition: 1s;
+    cursor: pointer;
+    height: 25vw;
+}
+main .container .taxi:hover {
+    background-color:yellow;
+}
+main .container .taxi .rect{
+    width: 15vw;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 15vw;
+    clip-path: polygon(100% 64%, 63% 100%, 100% 100%);
+    background-color: black;
+}
+main .container .taxi .relative{
+    width: 20vw;
+    position: relative;
+}
+main .container .taxi img{
+    width: 100%;
+    position: absolute;
+    top: -4vw;
+    right: .1vw;
+    object-fit: cover;
+}
+main .container .taxi .absolute{
+    width: 20vw;
+    /* border: 2px solid; */
+    padding-top: 6.5vw;
+}
+main .container .taxi .absolute h6{
+    font-size: 1.5vw;
+    font-weight: bolder;
+}
+main .container .taxi .absolute p{
+    font-size: .7rem;
+    margin-top: 1.2vw;
+    color: black;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+main .container .taxi .absolute i{
+    color: rgb(255, 102, 0);
+    font-size: 2.5vw;
+    font-family: 'poppins',sans-serif;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 1.2vw;
+    text-transform: uppercase;
+}
+main .container .taxi .absolute a{
+    background: gold;
+    transition: 1s;
+    border-radius: .4vw;
+    display: inline-block;
+    margin-top: 1.5vw;
+    text-transform: uppercase;
+    color: black;
+    font-family: 'poppins',sans-serif;
+    font-weight: 600;
+    font-size: 1vw;
+    padding: .5vw 1vw;
+}
+main .container .taxi .absolute a:hover{
+    background-color: black;
+    color: white;
+}
+
+/* blog */
+.visible{
+    height: 40vw;
+    background: url('../images/taxi.png');
+    background-position: center;
+    background-size: cover;
+}
+.visible h4{
+    color: gold;
+    font-family: 'poppins',sans-serif;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 2.3vw;
+    padding-top: 4.2vw;
+}
+.visible h5{
+    text-align: center;
+    color: white;
+    margin-top: -.01vw;
+    font-family: 'poppins',sans-serif;
+}
+.visible .icone{
+    width: 70vw;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin: 3.5vw  15vw;
+}
+.visible .icone .flex{
+    width: 25vw;
+    display: flex;
+    align-items: center;
+    margin-bottom: 3.5vw;
+    justify-content: space-evenly;
+}
+.visible .icone .flex .jaune{
+    width: 5vw;
+    height: 5vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: yellow;
+}
+.visible .icone .flex .jaune i{
+    color: black;
+}
+.visible .icone .flex .titre{
+    width: 19vw;
+    text-align: justify;
+}
+.visible .icone .flex .titre h6{
+    font-size: 1.2vw;
+    color: gold;
+}
+
+.visible .icone .flex .titre p{
+    font-size: .8rem;
+    margin: 1vw 0 0 1.8vw;
+    color: white;
+}
+.visible .btn{
+    width: 15vw;
+    margin: -2vw 42.5vw ;
+}
+.visible a{
+    background-color: gold;
+    color: black;
+    transition: 2s;
+    font-weight: 600;
+    border-radius: .5vw;
+    font-family: 'poppins',sans-serif;
+    text-transform: uppercase;
+    padding: .5vw 1vw;
+}
+.visible a:hover{
+    background: rgba(255, 255, 0, 0.438);
+    color: white;
+}
+
+/* blanc */
+.blanc{
+    height: 36.5vw;
+    overflow: hidden;
+}
+.blanc h5{
+    text-align: center;
+    font-family: 'poppins',sans-serif;
+    margin-top: 2vw;
+    text-transform: uppercase;
+    color: yellow;
+    font-size: 2vw;
+}
+.blanc h6{
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 2.3vw;
+    font-family: 'poppins',sans-serif;
+}
+.blanc .google{
+    width: 70vw;
+    margin: 1.5vw 15vw;
+     /* border: 2px solid red; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.blanc .google .rel{
+    margin-top: -12vw;
+}
+.blanc .google .rel p{
+    color: black;
+}
+.blanc .google .play{
+    width: 28vw;
+    text-align: justify;
+}
+.blanc .google .play h2{
+    font-family: 'poppins',sans-serif;
+    text-transform: lowercase;
+    font-size: 1.4vw;
+}
+.blanc .google .play h3{
+    font-family: 'poppins',sans-serif;
+    text-transform: capitalize;
+    font-size: 1.4vw;
+}
+.blanc .google .play p{
+    margin: 1vw 0;
+    font-size: 1.3vw;
+}
+.blanc .google .play a{
+    background: black;
+    padding: 1vw 1vw;
+    transition: 1.5s;
+    display: inline-block;
+    border-radius: 2vw;
+    margin-top: 2vw;
+}
+.blanc .google .play a:hover{
+    background: yellow;
+}
+.blanc .google .play a span{
+    color: rgb(255, 248, 248);
+}
+.fa-google-play{
+    color: aqua;
+}
+.fa-apple{
+    color: white;
+}
+.blanc .google .play img{
+    width:100%;
+    object-fit: contain;
+}
+
+/* floue */
+.floue{
+    background: url(../images/PLace-BG-image.png);
+    height: 40vw;
+    background-position: center;
+    background-size: cover;
+}
+.floue h3{
+    text-align:center ;
+    color: gold;
+    font-family: 'poppins',sans-serif;
+    padding-top: 5vw;
+    font-size: 1.8vw;
+    text-transform: uppercase;
+}
+.floue h4{
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 2.3vw;
+    margin-top: .3vw;
+    font-family: 'poppins',sans-serif;
+    color: white;
+}
+.floue .path{
+    width: 70vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 4.5vw 15vw;
+}
+.floue .path .message{
+    width: 30vw;
+    height: 20vw;
+    clip-path: polygon(0% 0%, 100% 0, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%);
+    background-color: rgb(7, 7, 7);
+    text-align: justify;
+    border-radius: 2vw;
+    padding: 2vw;
+}
+.floue .path .message p{
+    color: white;
+    font-size: .8rem;
+}
+.floue .path .message .album {
+    width: 18vw;
+    /* border: 2px solid yellow; */
+    display: flex;
+    margin-top: 1.5vw;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+.floue .path .message .album .txt{
+    width: 10vw;
+}
+.floue .path .message .album img{
+    width: 6vw;
+    height: 6vw;
+    border-radius: 50%;
+    transition: 1.5s;
+    cursor: pointer;
+    object-fit: cover;
+}
+.floue .path .message .album img:hover{
+    box-shadow: 0 0 1.2vw gray;
+}
+.floue .path .message .album .txt h5{
+    color: gold;
+    font-size: 1.2vw;
+    font-family: 'poppins',sans-serif;
+    text-transform: uppercase;
+}
+.floue .path .message .album .txt h6{
+    color: white;
+    text-transform: uppercase;
+    font-size: 1vw;
+    font-family: 'poppins',sans-serif;
+}
+
+/* yellow */
+.yellow{
+    background: gold;
+    padding: 5vw;
+    text-align: center;
+}
+.yellow h4{
+    text-transform: uppercase;
+    font-family: 'poppins',sans-serif;
+    font-size: 2vw;
+}
+.yellow p{
+    font-size: 4vw;
+    margin-top: .5vw;
+    text-transform: uppercase;
+    font-family: 'poppins',sans-serif;
+    font-weight: bolder;
+    color: black;
+}
+
+/* contact */
+#contact{
+    height: 28vw;
+    background: url(../images/Layer-3.png);
+    background-position: center;
+    background-size: cover;
+}
+#contact .section-contact{
+    width: 80vw;
+    height: 25vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 10vw;
+}
+#contact .section-contact .section-enfant{
+    width: 20vw;
+    text-align: justify;
+
+}
+.section-enfant h3{
+    color: white;
+    text-transform: uppercase;
+    font-family: 'poppins',sans-serif;
+}
+.section-enfant .ligne{
+    width: 19vw;
+    height: .4vw;
+    margin: 1.5vw 0;
+    background-color: gold;
+}
+.section-enfant  p{
+    color: white;
+    font-size: .8rem;
+}
+.section-enfant .awesome{
+    width: 10vw;
+    display: flex;align-items: center;
+    color: gold;
+    margin-top: 1.8vw;
+    cursor: pointer;
+    justify-content: space-between;
+}
+.awesome .fa-facebook-f,.fa-google-plus,.fa-instagram,.fa-twitter{
+    transition: 1s;
+}
+.awesome .fa-facebook-f:hover{
+   color: blue;
+}
+.awesome .fa-google-plus:hover{
+    color: rgba(247, 82, 82, 0.842);
+ }
+.awesome .fa-twitter:hover{
+    color: red;
+ }
+.awesome .fa-instagram:hover{
+    color:palevioletred;
+ }
+ .section-enfant .users{
+    width: 12vw;
+    text-align: justify;
+    display: flex;
+    flex-wrap: wrap;
+ }
+ .section-enfant .users span {
+    text-transform: capitalize;
+    font-size: .8rem;
+    display: inline-block;
+    font-family: 'poppins',sans-serif;
+    color: gold;
+ }
+.section-enfant .users span i{
+    color: white;
+    display: inline-block;
+    font-size: 2vw;
+}
+.section-enfant .users span:nth-child(2){
+    padding-top: .2vw;
+}
+.section-enfant .awesome .fa-android{
+    margin-left: 1vw;
+}
+.section-enfant .awesome .fa-apple{
+    margin-left: 3.3vw;
+}
+.mapss {
+    margin-top: 3.2vw;
+}
+.mapss i,span,p{
+    color: white;
+}
+.mapss span{
+    font-size: 1.2vw;
+    font-family: 'poppins',sans-serif;
+    display: inline-block;
+    margin-left: 1vw;
+}
+.mapss .textes{
+    width: 17.5vw;
+    /* border: 2px solid red; */
+    padding: .7vw;
+}
+.mapss .perfect{
+    width: 17.5vw;
+    display: flex;
+}
+.mapss .perfect p{
+    margin-left: 1.5vw;
+}
+
+ /* footer */
+ footer{
+    background: black;
+    text-align: center;
+    color: white;
+    padding: 2vw;
+ }
+ @media(max-width:1082px){
+    #contact .section-contact .mapss{
+        margin-top: 4.5vw;
+    }
+    #contact .section-contact .mapss .perfect{
+        width: 21vw;
+    }
+ }
+@media(max-width:1080px){
+    header .pic img{
+        display: none;
+    }
+}
+@media(max-width:1074px){
+    .blanc .google .play h2{
+        font-size: 1.6vw;
+    }
+    .blanc .google .play h3{
+        font-size: 1.3vw;
+    }
+    .blanc .google .play p{
+        font-size: 1.5vw;
+    }
+    .blanc .google .play a{
+        font-size: 1.2vw;
+    }
+}
+@media(max-width:1022px){
+    .floue .path .message{
+        height: 25vw;
+    }
+    .floue .path .message p{
+        font-size: 1.5vw;
+    }
+}
+@media(max-width:1013px){
+    #contact .section-contact .section-enfant:nth-child(1){
+        margin-top: 2vw;
+    }
+}
+@media(max-width:996px){
+    #feature .container .taxi{
+        width: 20vw;
+    }
+    #feature .container .taxi .absolute p{
+        font-size: 1.2vw;
+    }
+}
+@media(max-width:967px){
+    #contact .section-contact .section-enfant .users span{
+        font-size: 1.3vw;
+    }
+}
+@media(max-width:963px){
+    header nav .nav-links li a{
+        font-size: 1.5vw;
+    }
+}
+@media(max-width:955px){
+    .section .propos p{
+        font-size: 1.5vw;
+    }
+   .section .my-form form{
+        height: 28vw ;
+        background: white;
+   }
+}
+@media(max-width:898px){
+    #contact .section-contact .section-enfant:nth-child(2){
+        margin-top: 1vw;
+    }
+}
+@media(max-width:878px){
+    .section .propos a{
+        font-size: 1.5vw;
+    }
+}
+@media(max-width:868px){
+    .floue{
+        height: 43vw;
+    }
+}
+@media(max-width:845px){
+    .visible .icone{
+        margin: 2vw auto;
+        width: 80%;
+    }
+    .visible .icone .flex{
+        width: 35vw;
+    }
+    .visible .icone .flex .titre{
+        width: 30vw;
+    }
+    .visible .icone .flex .titre h6{
+        font-size: 1.5vw;
+    }
+    .visible .icone .flex .titre p{
+        font-size: 1.8vw;
+    }
+    .visible .btn {
+        margin-top: -4vw;
+    }
+    .visible .btn a{
+        font-size: 1.5vw;
+    }
+}
+@media(max-width:826px){
+    #contact .section-contact .section-enfant:nth-child(1) .awesome{
+        width: 15vw;
+    }
+}
+@media(max-width:789px){
+    #contact .section-contact .section-enfant h3{
+        font-size: 2vw;
+    }
+    #contact .section-contact .section-enfant:nth-child(1){
+        margin-top: 4vw;
+    }
+    #contact .section-contact .mapss{
+        margin-top: 5.5vw;
+    }
+}
+@media(max-width:768px){
+    /* header */
+    header {
+        height: 50vw;
+    }
+    header nav .logo{
+        width: 25vw;
+    }
+    header nav .logo h1{
+        font-size: 4vw;
+    }
+    header nav .logo h2{
+        font-size: 3.5vw;
+    }
+    header nav .nav-links li a{
+        display: none;
+    }
+    header nav .nav-links button{
+        display: block;
+    }
+    header .lettre{
+        margin-top: 8vw;
+    }
+    header .lettre h3{
+        font-size: 3vw;
+    }
+    header .lettre h4{
+        font-size: 4vw;
+    }
+    header .lettre p{
+        font-size: 3vw;
+    }
+
+    /* .section */
+    .section {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        height: 130vw;
+    }
+    .section .propos{
+        width: 80%;
+        margin: 1vw auto;
+    }
+    .section .propos h4{
+        font-size: 4.5vw;
+    }
+    .section .propos h5{
+        font-size: 3.5vw;
+    }
+    .section .propos p{
+        font-size: 3vw;
+    }
+    .section .propos a{
+        font-size: 4vw;
+    }
+    .section .propos form {
+        height: 45vw;
+    }
+    .section .my-form form h2{
+        font-size: 3.5vw;
+    }
+    .section .my-form form input{
+        width: 45%;
+    }
+
+    /* feature */
+    #feature {
+        height: 250vw;
+    }
+    #feature h5{
+        font-size: 5vw;
+    }
+    #feature h6{
+        font-size: 6vw;
+    }
+    #feature .container{
+        display: flex;
+        flex-direction: column;
+        margin-top: 10vw;
+        height: 220vw;
+        justify-content: space-between;
+    }
+    #feature .container .taxi{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        height: 60vw;
+        align-items: center;
+        justify-content: center;
+    }
+    #feature .relative{
+        left: 9vw;
+        top: -8vw;
+    }
+    #feature .container .taxi .relative img{
+        width: 40vw;
+    }
+    #feature .absolute{
+        margin-top: 5vw;
+        width: 60vw;
+    }
+    #feature .container .taxi .absolute p{
+        font-size: 3.2vw;
+        margin-bottom: 3vw;
+    }
+    #feature .container .taxi .absolute h6{
+        font-size: 4vw;
+    }
+    #feature .container .taxi .absolute i{
+        font-size: 5vw;
+    }
+    #feature .container .taxi .absolute a{
+        font-size: 4vw;
+        margin-top: 4vw;
+        padding: 2vw;
+    }
+    #feature .container .taxi  .rect{
+       width: 35vw;
+       height: 35vw;
+    }
+
+    /* visible */
+    .visible {
+        height: 200vw;
+    }
+    .visible h4{
+        font-size: 4vw;
+    }
+    .visible h5{
+        font-size: 4vw;
+    }
+    .visible .icone{
+        flex-direction: column;
+        width: 80vw;
+        margin-top: 8vw;
+        justify-content: space-between;
+        height: 150vw;
+    }
+    .visible .icone .flex {
+        width: 100%;
+        justify-content: space-between;
+    }
+    .visible .icone .flex .jaune{
+        width: 15vw;
+        height: 15vw;
+    }
+    .visible .icone .flex .jaune i{
+        font-size: 6vw;
+    }
+    .visible .icone .flex .titre{
+        width: 60vw;
+    }
+    .visible .icone .flex .titre h6{
+        font-size: 4vw;
+        margin-right: 18vw;
+    }
+    .visible .icone .flex .titre p{
+        font-size: 5vw;
+    }
+    .visible .btn {
+        margin:6vw 0 0 35vw;
+        width: 40vw;
+    }
+    .visible .btn a{
+        font-size: 4vw;
+        padding: 2vw;
+    }
+
+    /* blanc */
+    .blanc{
+        height: 150vw;
+    }
+    .blanc h5,h6{
+        font-size: 4vw;
+    }
+    .blanc h6{
+        font-size: 4vw;
+    }
+    .blanc .google {
+        flex-direction: column;
+        margin-top: 15vw;
+        margin: 20vw auto;
+        width: 90vw;
+    }
+    .blanc .google .play{
+        height: 40vw;
+        width: 100%;
+    }
+    .blanc .google .play h2{
+        font-size: 4.5vw;
+    }
+    .blanc .google .play h3{
+        font-size: 4vw;
+    }
+    .blanc .google .play p{
+        font-size: 4vw;
+    }
+    .blanc .google .play a{
+        font-size: 3vw;
+        padding: 2vw ;
+    }
+
+    /* floue */
+    .floue{
+        height: 250vw;
+    }
+    .floue .path{
+        height: 230vw;
+        flex-direction: column;
+        justify-content: space-around;
+    }
+    .floue .path .message {
+        width: 100%;
+        height: 90vw;
+        padding: 5vw;
+    }
+    .floue .path .message .album{
+        width: 100%;
+        margin-top: 4vw;
+    }
+    .floue .path .message .album img{
+        width: 15vw;
+        height: 15vw;
+        object-fit: cover;
+    }
+    .floue .path .message .album .txt {
+        width: 70%;
+    }
+    .floue .path .message .album .txt h5{
+        font-size: 4vw;
+    }
+    .floue .path .message .album .txt h6{
+        font-size: 4vw;
+    }
+    .floue .path .message p{
+        font-size: 5vw;
+    }
+    .floue h3{
+        font-size: 4vw;
+    }
+    .floue h4{
+        font-size: 5vw;
+    }
+
+    /* yellow */
+    .yellow h4{
+        font-size: 2.5vw;
+    }
+   
+    /* contact */
+    #contact {
+        height: 210vw;
+    }
+    #contact .section-contact{
+        flex-direction: column;
+        padding-top: 5vw;
+        height: 200vw;
+    }
+    #contact .section-contact .section-enfant{
+        width: 100%;
+        height: 60vw;
+    }
+    #contact .section-contact .section-enfant h3{
+        font-size: 4.5vw;
+    }
+    #contact .section-contact .section-enfant .ligne{
+        width: 38vw;
+        height: .6vw;
+    }
+    #contact .section-contact .section-enfant p{
+        font-size: 5vw;
+        margin-top: 5vw;
+    }
+    #contact .section-contact .section-enfant:nth-child(1) .awesome{
+        width: 40vw;
+        margin-top: 5vw;
+    }
+    #contact .section-contact .section-enfant:nth-child(1) .awesome i{
+        font-size: 5vw;
+    }
+    #contact .section-contact .section-enfant:nth-child(2) .awesome {
+        width: 50%;
+        margin-top: 4vw;
+    }
+    #contact .section-contact .section-enfant:nth-child(2) .awesome span {
+        font-size: 4vw;
+    }
+    
+    #contact .section-contact .section-enfant:nth-child(2) .awesome span i {
+        font-size: 4vw;
+    }
+    #contact .section-contact .section-enfant:nth-child(3){
+        margin-top: -5vw;
+    }
+    #contact .section-contact .mapss .textes{
+        width: 100%;
+        margin-top: 5vw;
+    }
+    #contact .section-contact .mapss .textes i{
+        font-size: 5.5vw;
+    }
+    #contact .section-contact .mapss .textes p{
+        margin-top: -2vw;
+    }
+
+    #contact .section-contact .mapss .textes span{
+        font-size: 4vw;
+    }
+    /* footer */
+    footer {
+        padding: 4vw;
+    }
+}
